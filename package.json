@@ -1,0 +1,29 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/mohdsalif-git/INTRO-TO-BACKEND#readme",
+  "bugs": {
+    "url": "https://github.com/mohdsalif-git/INTRO-TO-BACKEND/issues"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohdsalif-git/INTRO-TO-BACKEND.git"
+  },
+  "license": "ISC",
+  "author": "salif",
+  "main": "index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dns": "^0.2.2",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.9.1",
+    "nodemon": "^3.1.14"
+  }
+}
